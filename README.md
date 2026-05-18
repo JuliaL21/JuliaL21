@@ -1,4 +1,4 @@
-## Hi, I’m Julia Lobo 👋
+## Hi, I’m Julia Lobo 
 I am a Public Relations and Advertising student at the University of South Florida with a background that blends creative communication, technical experience, and entrepreneurship. I was born in Miami, Florida, and my family is originally from Brazil.
 
 I am currently completing a Certificate in Business Analytics and Information Systems, which allows me to approach communication through a data-driven lens. My goal is to work at the intersection of communication and technology—developing content strategies, designing visual materials, and using data to better understand and engage audiences.
