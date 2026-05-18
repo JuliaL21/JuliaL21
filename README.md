@@ -1,4 +1,11 @@
 ## Hi there 👋
+Hi, I’m Julia Lobo, a Public Relations and Advertising student at the University of South Florida with a background that blends creative communication, technical experience, and entrepreneurship. I was born in Miami, and my family is originally from Brazil.
+
+I am also completing a Certificate in Business Analytics and Information Systems, which allows me to approach communication through a more data-driven lens. My career goal is to work at the intersection of communication and technology, developing content strategies, designing visual materials, and using data to better understand and engage audiences.
+
+I work as an Audio and Visual Technician for USF IT, where I help run the technical side of events and keep everything running smoothly behind the scenes. This experience has strengthened my ability to think quickly, solve problems on the fly, and stay reliable in high-pressure situations.
+
+My technical skills include Adobe Creative Suite (InDesign, Illustrator, Photoshop), as well as Canva and CapCut for digital content creation. I am currently expanding my skills by learning SQL and Tableau for data analysis and visualization.
 
 <!--
 **JuliaL21/JuliaL21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
