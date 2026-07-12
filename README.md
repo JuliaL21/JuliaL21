@@ -80,4 +80,4 @@ During my free time, I enjoy exploring Tampa Bay and other parts of Florida, spe
 
 - [LinkedIn](https://www.linkedin.com/in/jtlobo)
 - [Portfolio](https://julialobo.abacusai.app/)
-- Email: jtlobo@usf.edu
+- Email: jtlobowork@gmail.com
